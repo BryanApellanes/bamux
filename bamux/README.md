@@ -51,4 +51,3 @@ dotnet run --project bamux
 - The legacy server code in `Program_bak.cs` is fully commented out / not compiled as the active entry point.
 - The generated DAO classes in `common/common_dao_tmp_snpd/` appear to be temporary/test artifacts.
 - No active web server, controllers, or request handling is present in the current code.
-- Cross-platform build output paths reference `$(HOMEDRIVE)$(HOMEPATH)/.bam/build/` which may not exist.
